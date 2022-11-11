@@ -10,3 +10,8 @@ Welcome to the learn-typescript wiki!
 - [ ] Third party Libraries
 - [ ] React, Express
 
+
+## Types
+- `number`
+- `string` : Supports single quote ('), double quote (") and back tick for template literal (`)
+- `boolean`: true, false. Does not support truthy or falsy
